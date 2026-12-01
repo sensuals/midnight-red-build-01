@@ -11,9 +11,9 @@ Pure Python stdlib. No network, no files read. Deterministic output.
 import os
 
 LINE = (
-    "I asked the build for one green check at midnight. "
-    "It gave me a tree's worth of red ornaments and a log file "
-    "that just says 'lol'."
+    "I told everyone the build broke itself at midnight. "
+    "It turned red and opened the black box: my voice at 23:58, "
+    "'ship it, nobody reads logs.'"
 )
 
 
@@ -23,7 +23,7 @@ def main() -> None:
     path = os.path.join(out_dir, "entry.txt")
     # Write the line byte-exact, no trailing newline: the gate counts
     # the file (1-180 chars) and the judge is shown the text exactly
-    # as submitted, so the file must be exactly one line, 130 chars.
+    # as submitted, so the file must be exactly one line, 140 chars.
     with open(path, "w", encoding="utf-8") as f:
         f.write(LINE)
 
